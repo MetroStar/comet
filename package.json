@@ -81,7 +81,7 @@
       "zod": "^4.6.7",
       "zod-validation-error": "^5.0.0"
     },
-    "minimatch": "^11.0.4"
+    "minimatch": "^11.0.10"
   },
   "allowScripts": {
     "esbuild@0.28.2": true,
